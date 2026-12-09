@@ -3,12 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>個人簡歷 | 劉宣麟</title>
+    <title>劉宣麟 | 個人簡歷網站</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>劉宣麟的個人簡歷</h1>
+    <!-- 導覽列 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <span class="logo">XuanLin.</span>
+            <ul class="nav-links">
+                <li><a href="#about">關於我</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#experience">經歷</a></li>
+                <li><a href="#projects">作品集</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 個人資訊區塊 -->
+    <header id="about" class="hero">
+        <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Amy961020" alt="個人示意頭像" class="avatar">
+        <h1>劉宣麟 (Xuan-Lin Liu)</h1>
+        <p class="subtitle">輔仁大學 醫學資訊與創新應用學士學位學程 大一</p>
+        <p class="bio">對醫療資訊系統、程式開發與資訊安全充滿熱情，致力於結合健康照護與數據技術解決實務問題。</p>
+        <div class="contact-links">
+            <a href="mailto:amy20071020@gmail.com" class="btn">Email 聯絡我</a>
+            <a href="https://github.com/amy961020" target="_blank" class="btn btn-outline">GitHub</a>
+        </div>
     </header>
+
+    <main class="container">
+        <!-- 技能展示區（下一步 A/B 測試會修改這個區塊，先放基礎版） -->
+        <section id="skills" class="section">
+            <h2>專業技能</h2>
+            <p>目前具備 Java 物件導向程式設計、Python 資料分析、Linux 基礎操作與網頁前端開發能力。</p>
+        </section>
+
+        <!-- 工作／經歷時間軸（涵蓋國中、高中、大一） -->
+        <section id="experience" class="section">
+            <h2>學習與成長經歷</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="time-badge">大一時期 (2026 - 現在)</span>
+                    <h3>輔仁大學 醫學資訊與創新應用學程</h3>
+                    <p>修習 Java 物件導向程式設計、Python 資料分析與計算機概論，並組隊參與「青年查證挑戰賽」培養資訊判讀與團隊協作力。</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="time-badge">高中時期 (2023 - 2026)</span>
+                    <h3>自主探索與資訊專題實作</h3>
+                    <p>參與校內資訊相關社團與專題研究，培養邏輯思維、簡報表達與基礎程式解題能力，確立跨足智慧醫療領域的志向。</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="time-badge">國中時期 (2020 - 2023)</span>
+                    <h3>班級幹部與社團活動</h3>
+                    <p>擔任班級資訊股長，協助管理教室數位設備與班級事務，從中建立責任感與基礎溝通協調能力。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 專案作品集展示（至少 3 件作品） -->
+        <section id="projects" class="section">
+            <h2>專案作品集</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>病患名單管理系統 (Java)</h3>
+                    <p class="role">角色分工：獨立開發與測試</p>
+                    <p>運用 Java 類別封裝、陣列與建構子設計醫療場域病患名單管理程式，支援資料新增、查詢與狀態追蹤。</p>
+                </article>
+                <article class="project-card">
+                    <h3>HTTP 網路封包與 Linux 實作分析</h3>
+                    <p class="role">角色分工：系統操作與報告撰寫</p>
+                    <p>透過 Linux 指令與 Shell Script 自動化任務，並使用 Wireshark 側錄分析 HTTP GET/POST 封包與 Cookie 傳遞機制。</p>
+                </article>
+                <article class="project-card">
+                    <h3>穿戴式健康監測傳輸安全企劃</h3>
+                    <p class="role">角色分工：架構設計與加密驗證</p>
+                    <p>探討智慧穿戴裝置生理數據傳輸隱私，結合 Python 資料加密與 Token 驗證機制提升醫療物聯網安全性。</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 劉宣麟 | Designed with HTML & CSS</p>
+    </footer>
 </body>
 </html>
